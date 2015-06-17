@@ -1,7 +1,6 @@
 sass目录结构：
 
-![frozenui-sass](https://cloud.githubusercontent.com/assets/582363/8204050/7536273c-1518-11e5-95cb-dced8a1980b4.png)
-
+![frozenuisass](https://cloud.githubusercontent.com/assets/582363/8204142/f9408c34-1518-11e5-868d-b78da89b9e52.png)
 
 增加部分
 
