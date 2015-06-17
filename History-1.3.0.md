@@ -1,15 +1,17 @@
 sass目录结构：
 
+![frozenui-sass](https://cloud.githubusercontent.com/assets/582363/8204050/7536273c-1518-11e5-95cb-dced8a1980b4.png)
+
 
 增加部分
 
-    border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
-    nowrap 
-    "util/placehold"
-    "util/grid"
-    "util/whitespace"
-    "util/justify"
-    layout: 增加ui-header和ui-footer
+    util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
+    util/nowrap 
+    util/placehold
+    util/grid
+    util/whitespace
+    util/justify
+    util/layout: 增加ui-header和ui-footer
 
 2. 修改
 
