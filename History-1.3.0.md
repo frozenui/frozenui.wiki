@@ -4,20 +4,53 @@ sass目录结构：
 
 增加部分
 
-    util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
+    "base/rem", 
+    "base/icon",
+    "base/icon-full",
+    "base/type",
+
     util/nowrap 
     util/placehold
     util/grid
     util/whitespace
     util/justify
-    util/layout: 增加ui-header和ui-footer
+    util/layout
 
-2. 修改
+   component/label
+   component/select
+   component/input
+   component/actionsheet
 
- 背景颜色用#f8f8f8
- searchbar改背景色和线框
+2. 修改部分
 
+base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
+ util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
+  component/searchbar改背景色和线框
 
+  component/badge 增加ui-badge-num
+    "component/reddot" 修改红点颜色
+    "component/avatar" 修改头像大小60，80，100，140
+    "component/tag" 使用字体实现
+    "component/btn-group" 修改底部按钮的样式
+    "component/newstips" 修改名称，ui-tips-news改为ui-newstips
+    "component/tooltips", 修改样式，增加关闭icon
+    "component/table", 修改样式，使用背景实现1px
+    "component/list", 增加ui-list-pure，去掉:active状态，增加.active，使用js实现按压态，默认两边间距15px，320px及以下机型为10px
+    "component/form",
+    "component/checkbox",
+    "component/switch",
+    "component/radio",
+    "component/select",
+    "component/input",
+    "component/searchbar",
+    "component/slider", 
+    "component/panel",
+    "component/progress",
+    "component/tab",
+    "component/loading",
+    "component/poptips", 
+    "component/dialog",
+    "component/selector",
 
 ### css代码修改
 - [x] 背景颜色用#f8f8f8，searchbar背景色也不对
