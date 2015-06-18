@@ -2,6 +2,7 @@ sass目录结构：
 
 ![frozenuisass](https://cloud.githubusercontent.com/assets/582363/8204142/f9408c34-1518-11e5-868d-b78da89b9e52.png)
 
+除了vip部分的合并为frozen.css，橙色字的是精简的basic.css。
 增加部分
 
     "base/rem", 
@@ -35,7 +36,7 @@ base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
     "component/newstips" 修改名称，ui-tips-news改为ui-newstips
     "component/tooltips", 修改样式，增加关闭icon
     "component/table", 修改样式，使用背景实现1px
-    "component/list", 增加ui-list-pure，去掉:active状态，增加.active，使用js实现按压态，默认两边间距15px，320px及以下机型为10px
+    "component/list", 增加ui-list-pure，增加ui-list-thumb-s，ui-list-icon，去掉:active状态，增加.active，使用js实现按压态，默认两边间距15px，320px及以下机型为10px
     "component/form",
     "component/checkbox",
     "component/switch",
