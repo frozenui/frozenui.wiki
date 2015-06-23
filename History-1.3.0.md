@@ -24,11 +24,11 @@ sass目录结构：
 
 2. 修改部分
 
-base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
- util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
-  component/searchbar改背景色和线框
+   base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
+   util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
+   component/searchbar改背景色和线框
 
-  component/badge 增加ui-badge-num
+    component/badge 增加ui-badge-num
     "component/reddot" 修改红点颜色
     "component/avatar" 修改头像大小60，80，100，140
     "component/tag" 使用字体实现
