@@ -5,7 +5,7 @@
 
 除了vip部分的合并为frozen.css。
 
-### 腾讯员工：
+### 内部员工：
 
 橙色字的是精简的basic.css，basic+vip为global.css。
 内部离线包仅存放basic.css 和 global.css，bid为2134。
