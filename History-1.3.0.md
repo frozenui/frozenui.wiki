@@ -3,7 +3,17 @@ sass目录结构：
 ![frozenuisass](https://cloud.githubusercontent.com/assets/582363/8204142/f9408c34-1518-11e5-868d-b78da89b9e52.png)
 
 
-除了vip部分的合并为frozen.css，橙色字的是精简的basic.css。
+包含所有css的full.css，除了vip部分的合并为frozen.css，橙色字的是精简的basic.css，basic+vip为
+global.css。
+
+### 腾讯员工：
+
+内部离线包仅存放basic.css 和 global.css，bid为2134。
+
+http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/global.css?bid=2134
+http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
+
+使用其他的css需要在项目内部引入。
 
 1. 增加部分
 	
