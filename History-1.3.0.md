@@ -17,52 +17,50 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 
 ### 修改记录
 
-1. 增加部分
+#### 增加部分
 	
-	* base/rem 支持rem
-	* base/icon 使用iconfont实现图标
-	* base/icon-full 全部frozenui的图标
-	* base/type 文本
-	
-	* util/nowrap 文字截断
-	* util/placehold 占位，包括加载中的内容占位和普通图片占位
-	* util/grid 网格，多行使用float，单行使用flex
-	* util/whitespace 两边留白，320及以下两边10px，以上15px
-	* util/justify 两端对齐的解决方案
-	* util/layout 布局，头尾，flex布局
-	
-	* component/label 标签，两种
-	* component/select 普通下拉框
-	* component/input 普通一行输入框
-	* component/actionsheet 菜单选择
-	* component/panel 面板，带标题和内容
+* base/rem 支持rem
+* base/icon 使用iconfont实现图标
+* base/icon-full 全部frozenui的图标
+* base/type 文本
+* util/nowrap 文字截断
+* util/placehold 占位，包括加载中的内容占位和普通图片占位
+* util/grid 网格，多行使用float，单行使用flex
+* util/whitespace 两边留白，320及以下两边10px，以上15px
+* util/justify 两端对齐的解决方案
+* util/layout 布局，头尾，flex布局
+* component/label 标签，两种
+* component/select 普通下拉框
+* component/input 普通一行输入框
+* component/actionsheet 菜单选择
+* component/panel 面板，带标题和内容
 
-2. 修改部分
+#### 修改部分（加粗的是有dom修改的）
 
-   * base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
-   * util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
-   * component/searchbar 改背景色和线框
-   * component/badge 增加ui-badge-num
-   * component/reddot 修改红点颜色
-   * component/avatar 修改头像大小60，80，100，140
-   * component/tag 使用iconfont实现
-   * component/btn 拆分出btn-progress
-   * component/btn-group 修改底部按钮的样式
-   * component/newstips  修改名称和样式，使用最新的黑色背景，ui-tips-news改为_ui-newstips_
-   * component/tooltips  修改样式，增加关闭icon，图标使用iconfont
-   * component/table 修改样式，使用背景实现1px
-   * component/list 增加ui-list-pure，增加ui-list-thumb-s，ui-list-icon
-   * component/form 增加checkbox和select在表单中的样式
-   * component/checkbox 用iconfont实现
-   * component/radio 用iconfont实现
-   * component/progress 区分图片上的进度条和普通进度条，图片上的进度条写在ui-grid-halve和ui-grid-trisect结构内
-   * component/tab 去掉_fixed_定位，如果要固顶可结合ui-header使用
-   * component/loading 增加ui-loading-block
-   * component/poptips 用iconfont实现 
-   * component/dialog dom中去掉_ui-btn-group_
+* base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
+* util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
+* component/searchbar 改背景色和线框
+* component/badge 增加ui-badge-num
+* component/reddot 修改红点颜色
+* component/avatar 修改头像大小60，80，100，140
+* component/tag 使用iconfont实现
+* component/btn 拆分出btn-progress
+* component/btn-group 修改底部按钮的样式
+* component/newstips  修改名称和样式，使用最新的黑色背景，ui-tips-news改为**ui-newstips**
+* component/tooltips  修改样式，增加关闭icon，图标使用iconfont
+* component/table 修改样式，使用背景实现1px
+* component/list 增加ui-list-pure，增加ui-list-thumb-s，ui-list-icon
+* component/form 增加checkbox和select在表单中的样式
+* component/checkbox 用iconfont实现
+* component/radio 用iconfont实现
+* component/progress 区分图片上的进度条和普通进度条，图片上的进度条写在ui-grid-halve和ui-grid-trisect结构内
+* component/tab 去掉了**fixed**定位，如果要固顶可结合ui-header使用
+* component/loading 增加ui-loading-block
+* component/poptips 用iconfont实现 
+* component/dialog dom中去掉**ui-btn-group**
    
-3. 特别注意：
+#### 特别注意：
  
-    _大面积的:active像list，form，slider，grid都改成.active,使用js实现按压态_
-    
-    _list和form以及panel的title默认两边间距15px，320px及以下机型为10px_
+> 大面积的:active像list，form，slider，grid都改成.active,使用js实现按压态
+>     
+> list和form以及panel的title默认两边间距15px，320px及以下机型为10px
