@@ -55,7 +55,7 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 * component/radio 用iconfont实现
 * component/progress 区分图片上的进度条和普通进度条，图片上的进度条写在ui-grid-halve和ui-grid-trisect结构内
 * component/tab 去掉了**fixed**定位，如果要固顶可结合ui-header使用
-* component/loading 增加ui-loading-block
+* component/loading 增加ui-loading-block，替代原来的**ui-dialog-notice**
 * component/poptips 用iconfont实现 
 * component/dialog dom中去掉**ui-btn-group**
    
