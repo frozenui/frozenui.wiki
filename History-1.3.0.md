@@ -35,7 +35,7 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 * component/actionsheet 菜单选择
 * component/panel 面板，带标题和内容
 
-#### 修改部分（加粗的是有dom修改或影响较大的改动）
+#### 修改部分
 
 * base/reset 背景颜色改用#f8f8f8，去掉对input，textarea等样式重置
 * util/border 里增加圆角ui-border-radius，原来的ui-border改用背景的方式
@@ -43,24 +43,33 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 * component/badge 增加ui-badge-num
 * component/reddot 修改红点颜色
 * component/avatar 修改头像大小60，80，100，140
-* component/tag 使用iconfont实现
 * component/btn 拆分出btn-progress
-* component/btn-group 修改底部按钮的样式，改成多个ui-btn-lg实现，原来的底部按钮改用**`ui-footer-btn`**
-* component/newstips  修改名称和样式，使用最新的黑色背景，ui-tips-news改为**`ui-newstips`**
-* component/tooltips  修改样式，增加关闭icon，图标使用iconfont
+* component/tooltips  修改样式，增加关闭icon
 * component/table 修改样式，使用背景实现1px
 * component/list 增加ui-list-pure，增加ui-list-thumb-s，ui-list-icon
 * component/form 增加checkbox和select在表单中的样式
-* component/checkbox 用iconfont实现
-* component/radio 用iconfont实现
 * component/progress 区分图片上的进度条和普通进度条，图片上的进度条写在ui-grid-halve和ui-grid-trisect结构内
-* component/tab 去掉了**`fixed`**定位，如果要固顶可结合ui-header使用
-* component/loading 增加ui-loading-block，替代原来的**`ui-dialog-notice`**
-* component/poptips 用iconfont实现 
-* component/dialog dom中去掉**`ui-btn-group`**
-   
+* component/tab 去掉了 **`fixed`** 定位，如果要固顶可结合ui-header使用
+* component/poptips, component/tooltips, component/checkbox, component/radio, component/tag, component/searchbar  component/form, util/arrowlink 图标用iconfont实现 
+
+#### 修改部分2（有dom修改的）
+* component/btn-group 修改底部按钮的样式，改成多个ui-btn-lg实现，原来的底部按钮改用 **`ui-footer-btn`**
+* component/newstips  修改名称和样式，使用最新的黑色背景，ui-tips-news改为 **`ui-newstips`**
+* component/loading 增加ui-loading-block，替代原来的 **`ui-dialog-notice`**
+* component/dialog dom中去掉 **`ui-btn-group`**
+
 #### 特别注意：
  
 > 大面积的:active像list，form，slider，grid都改成.active,使用js实现按压态
+  代码可参考：
+  ````
+    $('.ui-list').delegate( "li", "click", function(e){
+        var item = $(this);
+        item.addClass('active');
+        setTimeout(function(){
+            item.removeClass('active');
+        },300)
+    });
+  ````
 >     
 > list和form以及panel的title默认两边间距15px，320px及以下机型为10px
