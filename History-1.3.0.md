@@ -5,7 +5,7 @@
 
 除了vip部分的合并为frozen.css。
 
-### 内部员工：
+### 内部使用：
 
 橙色字的是精简的basic.css，basic+vip为global.css。
 内部离线包仅存放basic.css 和 global.css，bid为2134。
@@ -13,7 +13,7 @@
 http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/global.css?bid=2134
 http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 
-使用其他的css需要在项目内部引入。
+使用其他的css需要在项目内部引入，可以直接拉svn使用sass。
 
 ### 修改记录
 
