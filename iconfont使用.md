@@ -43,8 +43,8 @@ iconfont-full.ttf：
   ![3](https://cloud.githubusercontent.com/assets/582363/6868512/2b72fc9c-d4c7-11e4-851c-631aa7b583e7.jpg)
 
 4. 涂黑
-<style type="text/css">img{width: 200px}</style>
-<img src="https://cloud.githubusercontent.com/assets/582363/6868626/0e8d2d40-d4c8-11e4-946a-9848bf9aad35.jpg">
+
+  ![4](https://cloud.githubusercontent.com/assets/582363/6868626/0e8d2d40-d4c8-11e4-946a-9848bf9aad35.jpg)
 
   会变成这样
 
