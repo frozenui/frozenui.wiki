@@ -20,7 +20,7 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 #### 增加部分
 	
 * base/rem 支持rem
-* base/icon 使用iconfont实现图标
+* base/icon 其他组件里用到的图标
 * base/icon-full 全部frozenui的图标
 * base/type 文本
 * util/nowrap 文字截断
