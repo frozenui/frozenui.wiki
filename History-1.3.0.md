@@ -46,7 +46,7 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 * component/btn 拆分出btn-progress
 * component/tooltips  修改样式，增加关闭icon
 * component/table 修改样式，使用背景实现1px
-* component/list 增加ui-list-pure，增加ui-list-thumb-s，ui-list-icon
+* component/list 增加ui-list-pure，ui-list-one增加ui-list-thumb-s，ui-list-icon
 * component/form 增加checkbox和select在表单中的样式
 * component/progress 区分图片上的进度条和普通进度条，图片上的进度条写在ui-grid-halve和ui-grid-trisect结构内
 * component/tab 去掉了 **`fixed`** 定位，如果要固顶可结合ui-header使用
