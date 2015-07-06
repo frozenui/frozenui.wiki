@@ -11,11 +11,13 @@
 内部离线包仅存放basic.css 和 global.css，bid为2134。
 
 http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/global.css?bid=2134
+
 http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css?bid=2134
 
 使用其他的css需要在项目内部引入，可以直接拉svn使用sass。
 
-直接引用全部css（不带vip）: http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/frozen.css，带vip的http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/full.css
+直接引用全部css（不带vip）: http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/frozen.css，
+带vip的http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/full.css
 
 combo引用 : http://i.gtimg.cn/c/=/vipstyle/frozenui/1.3.0/css/reset.css,/vipstyle/frozenui/1.3.0/css/notice.css
 
