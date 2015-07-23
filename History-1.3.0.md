@@ -1,6 +1,6 @@
 ### sass目录结构：
 
-![frozenuisass](https://cloud.githubusercontent.com/assets/582363/8667660/fb809b34-2a34-11e5-810d-f17f197a736d.png)
+![sass](http://frozenui.github.io/img/frozenuisass.png)
 
 不带vip部分的合并为frozen.css。
 
