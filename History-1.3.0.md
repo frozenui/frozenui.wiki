@@ -12,7 +12,7 @@ http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/global.css
 
 http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/basic.css
 
-使用其他的css需要在项目内部引入，可以直接拉svn使用sass。
+使用其他的css需要在项目内部引入，可以直接使用sass。
 
 直接引用全部css（不带vip）: http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/frozen.css，
 带vip的http://i.gtimg.cn/vipstyle/frozenui/1.3.0/css/full.css
