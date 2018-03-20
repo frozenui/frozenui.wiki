@@ -1,0 +1,14 @@
+# 目录优化
+* 所有组件重新归类整理
+# Button
+* 优化安卓端垂直居中显示问题
+* 行高优化调整
+# Dialog
+* 新增功能弹窗样式，相关类名：.ui-dialog-function
+* 新增运营弹窗样式，相关类名：.ui-dialog-operate
+# Subscript
+* 新增角标规范，相关类名：.ui-subscript
+# Tab
+* 去除类名.ui-tab-nav-bisect，自适应两个tab的情况
+# Arrowlink
+* 箭头图标默认实现方式为图片格式，另提供iconfont实现方式方案，相关类名.ui-arrowlink-iconfont和.ui-list-link-iconfont
