@@ -17,7 +17,6 @@
     ├── pic
     ├── psd
     ├── sprite 雪碧图小图
-    ├── jinja 模板引擎
     │ └── index.html
     │   └── include
     │  		  ├── header.html
