@@ -6,7 +6,7 @@
 ### 项目目录
 
 ```
-└── my_project_name
+ my_project_name
     ├── html
     │   └── index.html
     ├── css
